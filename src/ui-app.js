@@ -1726,7 +1726,9 @@ function createApp(opts) {
         h('div', { text: t('credit_by') }),
         h('div', null,
           second ? h('span', { text: second }) : null,
-          h('a', { class: 'link', href: t('credit_url'), target: '_blank', rel: 'noopener' }, t('credit_link')))));
+          h('a', { class: 'link', href: t('credit_url'), target: '_blank', rel: 'noopener' }, t('credit_link'))),
+        h('div', null,
+          h('a', { class: 'link credit-legal', href: t('legal_url'), target: '_blank', rel: 'noopener' }, t('legal_title')))));
   }
 
   function renderBody() {
