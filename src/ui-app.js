@@ -1729,7 +1729,7 @@ function createApp(opts) {
           h('a', { class: 'link', href: t('credit_url'), target: '_blank', rel: 'noopener' }, t('credit_link')))));
   }
 
-  // 隐私与条款：署名块之外的独立小字一行
+  // 隐私与条款：署名块紧上方、块外的独立小字一行
   function legalLink() {
     return h('a', { class: 'link legal', href: t('legal_url'), target: '_blank', rel: 'noopener' }, t('legal_title'));
   }
@@ -1755,7 +1755,7 @@ function createApp(opts) {
     } else {
       content = h('div', { class: 'col' }, renderPlan());
     }
-    if (!SERVER && S.view === 'plan') content.append(creditBlock(), legalLink());
+    if (!SERVER && S.view === 'plan') content.append(legalLink(), creditBlock());
     body.append(content);
     growAll(body);
     body.scrollTop = st;

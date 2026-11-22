@@ -328,8 +328,9 @@ textarea.in.big { min-height: 9em; line-height: 1.7; }
 /* 作品署名 */
 .credit { display: flex; align-items: center; gap: 0.8em; margin: 2.4em 0 0; }
 .credit-avatar { flex: none; width: 48px; height: 48px; border-radius: 0.4em; object-fit: cover; }
-.legal { position: relative; display: block; width: fit-content; margin: 2.4em 0 0; font-size: 0.75em; line-height: 1.5; color: var(--muted); }
-.legal::after { content: ''; position: absolute; left: 0; right: 0; top: -16px; bottom: -16px; }
+.legal { position: relative; display: block; width: fit-content; margin: 2.4em 0 0.4em; font-size: 0.75em; line-height: 1.5; color: var(--muted); }
+.legal + .credit { margin-top: 0; }
+.legal::after { content: ''; position: absolute; left: 0; right: 0; top: -16px; bottom: -4px; }
 .credit-text { min-width: 0; font-size: 0.9em; line-height: 1.5; color: var(--muted); overflow-wrap: anywhere; }
 
 /* 写问题：固定在窗口最下面，在滚动区之外 */
